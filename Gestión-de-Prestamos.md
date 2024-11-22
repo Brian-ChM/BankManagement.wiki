@@ -119,7 +119,7 @@ public class TermInterestRate
 
 ### 1. Plazo y Tasa de Interés
 
-***[GET] `/api/terms`***
+`[GET] /api/terms`
 
 Obtener todos los plazos y tasas de interés.
 
@@ -129,7 +129,7 @@ Obtener todos los plazos y tasas de interés.
 
 ### 2. Simulador de Cuota
 
-***`[POST] /api/loans/simulate`***
+`[POST] /api/loans/simulate`
 
 Simular el importe de una cuota mensual.
 Body:
@@ -147,7 +147,7 @@ Body:
 
 ### 3. Solicitud de Préstamo
 
-***`[POST] /api/loan-requests`***
+`[POST] /api/loan-requests`
 
 Crear una solicitud de préstamo.
 Body:
@@ -161,11 +161,11 @@ Body:
 }
 ```
 
-***`[GET] /api/loan-requests`***
+`[GET] /api/loan-requests`
 
 Listar todas las solicitudes de préstamo.
 
-***`[GET] /api/loan-requests/{id}`***
+`[GET] /api/loan-requests/{id}`
 
 Obtener los detalles de una solicitud específica.
 
@@ -175,7 +175,7 @@ Obtener los detalles de una solicitud específica.
 
 ### 4. Aprobación/Rechazo de Solicitudes
 
-***`[POST] /api/loan-requests/{id}/approve`***
+`[POST] /api/loan-requests/{id}/approve`
 
 Aprobar una solicitud de préstamo.
 Body (opcional):
@@ -186,7 +186,7 @@ Body (opcional):
 }
 ```
 
-***`[POST] /api/loan-requests/{id}/reject`***
+`[POST] /api/loan-requests/{id}/reject`
 
 Rechazar una solicitud de préstamo.
 Body:
@@ -202,7 +202,7 @@ Body:
 
 ### 5. Consulta de Detalles de un Préstamo
 
-***`[GET] /api/loans/{id}`***
+`[GET] /api/loans/{id}`
 
 Obtener los detalles de un préstamo aprobado.
 
@@ -212,7 +212,7 @@ Obtener los detalles de un préstamo aprobado.
 
 ### 6. Pago de Cuotas
 
-***`[POST] /api/payments`***
+`[POST] /api/payments`
 
 Registrar un pago de una o más cuotas.
 Body:
@@ -230,22 +230,22 @@ Body:
 
 ### 7. Listado de Cuotas
 
-***`[GET] /api/loans/{id}/installments`***
+`[GET] /api/loans/{id}/installments`
 
 Listar cuotas de un préstamo con filtros opcionales:
 Query Parameters:
 
-_status = pending (cuotas pendientes)._
+* status = pending (cuotas pendientes).
 
-_status = paid (cuotas pagadas)._
+* status = paid (cuotas pagadas).
 
-_status = all (todas las cuotas)._
+* status = all (todas las cuotas).
 
 ---
 
 ### 8. Listado de Cuotas Atrasadas
 
-***`[GET] /api/installments/overdue`***
+`[GET] /api/installments/overdue`
 
 Listar todas las cuotas atrasadas.
 
